@@ -1,4 +1,4 @@
-The working team is of five students going for computer programming. At the beginning of the development process we will work as a full team.In addition we will plan the timetable.From then on, the rest of the development process will be carried out singly or in pairs.
+The working team is of six students going for computer programming. At the beginning of the development process we will work as a full team. In addition we will plan the timetable.From then on, the rest of the development process will be carried out singly or in pairs.
 
 Risk Management:
 
@@ -6,7 +6,7 @@ The risks which could arise are: 1. Misunderstanding of the customer requirement
 
 How can reduce/deal with them?
 
-First, we will sit down with the customer and make sure that we fully understand what his requirements. We will verify with him the requirements and in addition, explain to him that our time is short and changes / additions during the project can be a problem and he may have to be flexible about his requirements. We will build a primary product (prototype bases) to get the costumer's feedback . In order to deal with the risk of not meeting deadlines - we will plan the schedule in advance with providing small extra time for each task - to enable a small delay in time without changing the deadline. We will set meetings of the team members to assess the progress of the project. The Compatibility issue will solve with libraries and various technologies designed to solve these problems. We will solve the problem of security through secure purchase so that the customer can buy without fear of exposing their personal information.
+First, we will sit down with the customer and make sure that we fully understand what his requirements. We will verify with him the requirements and in addition, explain to him that our time is short and changes / additions during the project can be a problem and he may have to be flexible about his requirements. We will build a primary product (prototype bases) to get the costumer's feedback . In order to deal with the risk of not meeting deadlines - we will plan the schedule in advance with providing small extra time for each task - to enable a small delay in time without changing the deadline. We will set meetings of the team members to assess the progress of the project and to avoid integrating small parts problems. We will solve the problem of security through secure purchase so that the customer can buy without fear of exposing their personal information.
 
 Built of product:
 
