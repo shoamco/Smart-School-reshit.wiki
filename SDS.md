@@ -43,6 +43,12 @@ Our DB & Login will be provided by "MySQL DB"
 
 ### CRC - Class Diagrams
 
+
+###Sequence Diagrams:
+
+###State Chart Diagrams:
+
+
 ### Risk Management
 
 | * | Risk  | Severity | Probability | Risk prevention | Response |
