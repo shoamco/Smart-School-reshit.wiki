@@ -43,11 +43,11 @@ Our DB & Login will be provided by "MySQL DB"
 
 ### CRC - Class Diagrams
 
-
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/classes%20(1).png">
 ###Sequence Diagrams:
-
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Sequence.png">
 ###State Chart Diagrams:
-
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/state%20chart.png">
 
 ### Risk Management
 
