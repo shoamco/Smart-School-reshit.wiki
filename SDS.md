@@ -42,12 +42,23 @@ Our DB & Login will be provided by "MySQL DB"
 
 
 ### CRC - Class Diagrams
-
+**represent the object oriented view and classs asssociations of a system.**
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/classes%20(1).png">
 ###Sequence Diagrams:
+**head-teacher logs in to the application select a class conforms the grades and logs out**
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Sequence.png">
 ###State Chart Diagrams:
+**Describes the application in a functional way**
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/state%20chart.png">
+
+###  Non-functional Requirements
+* The login system will provide protections to user's sensitive information.
+* The Login system will also allow different Functionality for all kind of users.
+* Access admin account through the Smart-Scholl-reshit web site.
+* Verification will be by e-mail and password
+* The database should be quick
+* a simple interface that can be understood quickly
+* The system will work with MySQL database
 
 ### Risk Management
 
