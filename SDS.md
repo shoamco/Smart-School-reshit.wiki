@@ -12,7 +12,6 @@ This document serves us as a documentation, and a guideline to the implementatio
 * Realizing preparation clearly code
 * Focus on the developments we should think about in advance, before we start coding.
 * Help us to split the tasks of the implementation between team members.
-* **Verification Engine** - Build an engine to Verify company users.
 
 
 In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.
