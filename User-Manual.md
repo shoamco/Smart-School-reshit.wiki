@@ -20,7 +20,7 @@ For each user there will be open different screen witch will show diffrent infor
 
 ###After login to the user can enjoy the following options:
 
-**principle,head-teacher,main-teacher,teacher**
+**principle, head-teacher, main-teacher, teacher**
 * see student in his teaching class/charge area
 * see student information
 
