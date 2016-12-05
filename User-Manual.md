@@ -18,7 +18,7 @@ The user types in username password (through google authorization) and to fill a
 For each user there will be open different screen witch will show diffrent information.
 
 
-#After login to the user can enjoy the following options:
+###After login to the user can enjoy the following options:
 
 **principle,head-teacher,main-teacher,teacher**
 * see student in his teaching class/charge area
