@@ -6,9 +6,9 @@
 mockup link
 
 ###[User-Manual](https://github.com/shoamco/Smart-School-reshit/wiki/User-Manual)    
-Company-User manual (MadeJLM and Company Admin manuals will be added later)
+
 
 ###[Developers Manual](https://github.com/shoamco/Smart-School-reshit/wiki/development)
 
 ###Next Iteration:
-[Iteration 1](https://github.com/RoiZundak/madeJLM-Company/wiki/MVP)
+[Iteration 1](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-1)
