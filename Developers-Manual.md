@@ -3,9 +3,10 @@ You can find and download in the [ code page ](https://github.com/shoamco/Smart-
 
 #Project code
 The code is managed on 'github', and written the following languages:
-*HTML
-*JS-Angular
-*CSS
+
+* HTML
+* JS-Angular
+* CSS
 
 #License
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
@@ -18,9 +19,9 @@ For bugs you can open an issue through [ Issues board ](https://github.com/shoam
 
 
 #Compilation & Running
-1.Make sure MongoDB server is running
-2.Upload your Drive API files (client_secret.json & drive-nodejs-creds.json) to your server - for more info [ click here](https://developers.google.com/drive/v3/web/quickstart/nodejs)
-3.use npm start to start the server
+* Make sure MongoDB server is running
+* Upload your Drive API files (client_secret.json & drive-nodejs-creds.json) to your server - for more info [ click here](https://developers.google.com/drive/v3/web/quickstart/nodejs)
+* use npm start to start the server
     npm run debug run server with debug messages
 
 
