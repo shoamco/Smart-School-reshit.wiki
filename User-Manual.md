@@ -28,7 +28,7 @@ For each user there will be open different screen witch will show diffrent infor
 * grade and evaluation for each student
 
 **main-teacher**
-* edit and conform teacher gradefor his students
+* edit and conform teacher grade for his students
 
 **head-teacher**
 * edit and conform (teachers)grades for all classes that he is incharge
