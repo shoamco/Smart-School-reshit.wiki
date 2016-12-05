@@ -1,4 +1,28 @@
-# User Manual
+#Code access
+You can find and download in the [ code page ](https://github.com/shoamco/Smart-School-reshit) 
+
+#Project code
+The code is managed on 'github', and written the following languages:
+*HTML
+*JS-Angular
+*CSS
+
+#License
+This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
+
+#bug
+In case you found bug in "Smart-School" please report in one of the next ways:
+For bugs you can open an issue through [ Issues board ](https://github.com/shoamco/Smart-School-reshit/issues)
+ 
+#Directory structure and files in the project
+
+
+#Compilation & Running
+1.Make sure MongoDB server is running
+2.Upload your Drive API files (client_secret.json & drive-nodejs-creds.json) to your server - for more info [ click here](https://developers.google.com/drive/v3/web/quickstart/nodejs)
+3.use npm start to start the server
+    npm run debug run server with debug messages
+
 
 ## Getting Started
 "Smart-Schol" is an Pre-Army behevioral school that offers students who finished school and about to join the IDF- a year of preparation in a diversed ways.
