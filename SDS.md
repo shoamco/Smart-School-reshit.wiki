@@ -21,15 +21,14 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 |   *   |**Main ability**  |**Description**             | **Risks**                            |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
 |1|Web application based on a private server using C-panel admin| Unexperienced Web App Programmers|Med|
-|2|multiple companies support| Companies Low participation |Low|
-|3|smart school Admin Login| Enabling access to smart school admin to create company admins  |High|
-|4|Company Admin Login  |Enabling access to admin company to create company users      |High|
-|5|Company Users Login  |Enabling access to companies users                            |High|
-|6|DB Access            | When needed to push/pull Data                                |Med|
-|7|Security             | Access from outside to private information                   |High|
-|8|Connection to smart school   |Syncoronization with the client side             |Med|
-|9|grade confirmation  |Enable to the main-teacher to confirm student grade          |High|
-|10|block confirmed grades |after confirming grade block the option of changing grade        |High|
+|2|smart school Admin Login| Enabling access to smart school admin to create company admins  |High|
+|3|Company Admin Login  |Enabling access to admin company to create company users      |High|
+|4|Company Users Login  |Enabling access to companies users                            |High|
+|5|DB Access            | When needed to push/pull Data                                |Med|
+|6|Security             | Access from outside to private information                   |High|
+|7|Connection to smart school   |Syncoronization with the client side             |Med|
+|8|grade confirmation  |Enable to the main-teacher to confirm student grade          |High|
+|9|block confirmed grades |after confirming grade block the option of changing grade        |High|
  
 
 ## UML Diagrams
@@ -45,14 +44,12 @@ Our DB & Login will be provided by "MySQL DB"
 **represent the object oriented view and classs asssociations of a system.**
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/classes%20(1).png">
 ###Sequence Diagrams:
-**head-teacher logs in to the application select a class conforms the grades and logs out**
+**head-teacher logs in to the application in to his home page  select a class to conform a class grades, conforms the conformed class would have a mark that it was conformed, and then logs out of the systum**
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Sequence.png">
-###State Chart Diagrams:
-**Describes the application in a functional way**
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/state%20chart.png">
+
 
 ###  Non-functional Requirements
-* The login system will provide protections to user's sensitive information.
+* we will use google accounts (authorization) for scure login.
 * The Login system will also allow different Functionality for all kind of users.
 * Access admin account through the Smart-Scholl-reshit web site.
 * Verification will be by e-mail and password
@@ -67,5 +64,6 @@ Our DB & Login will be provided by "MySQL DB"
 |1|Dissatisfaction of the costumer  |  2   |    1     |  Working in collaboration with the costumer according to what he needs from the software.      |    Modification until certain level                  |
 |2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
 |3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
-|4| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
+|4| integrating small parts problems| 3 | 3 | will set meetings of the team members to assess the progress of the project 
+|5| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
 <hr\>
