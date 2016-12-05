@@ -1,7 +1,7 @@
 #Software Design Specification
 
 This document serves us as a documentation, and a guideline to the implementation of our product, and supply a snapshot of the intended system from multiple points of view.    
-We've taken into account the madeinJLM requirements and designed the system according to it
+
 
 ## Document Goals
 * **Data Base** - The Db is an important feature of our product, so we'll work on it after the server is up and running.
@@ -66,8 +66,6 @@ Our DB & Login will be provided by "MySQL DB"
 |---| ----- | -------- | ----------- | --------------- |--------- |    
 |1|Dissatisfaction of the costumer  |  2   |    1     |  Working in collaboration with the costumer according to what he needs from the software.      |    Modification until certain level                  |
 |2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
-|3| Low security level | 2 | 2  | Using AES encripition built in sqlDB | Contact all users and change passwords |
-|4| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
-|5| Lack of space in datastore | 3 | 1  | Market survey | Pay money or be more efficent with our code  |
-|6| Lack of time for complete missions | 3 | 3  | Split the work between the members | Ask for extension  |
+|3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
+|4| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
 <hr\>
