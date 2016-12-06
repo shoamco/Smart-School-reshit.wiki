@@ -22,6 +22,18 @@ For bugs you can open an issue through [ Issues board ](https://github.com/shoam
  
 #Directory structure and files in the project
 
+In the meanwhile, these are the directories and files that we have in the project:
+
+Client - include all files of client side:
+
+* controllers - This directory contains all the java script files.
+     * views - This directory contains all the HTML files.
+     * css - This directory contains all the css files - the style sheets.
+     * src - This directory contains impotred files that we used in the project like classes of bootstrap and angular.
+     * app.js - The main java script file of the project.
+* index.html - The main HTML file of the project.
+
+*package.json - This file presents the impotred code packages that are needed to run this application.
 
 #Compilation & Running
 * Make sure MongoDB server is running
