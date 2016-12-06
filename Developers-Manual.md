@@ -37,7 +37,7 @@ Client - include all files of client side:
 
 #Compilation & Running
 * install  Visual studio 
-*. MongoDB Compile
+* MongoDB Compile
 * Make sure MongoDB server is running 
 * build and run. 
  
