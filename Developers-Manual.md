@@ -4,9 +4,16 @@ You can find and download in the [ code page ](https://github.com/shoamco/Smart-
 #Project code
 The code is managed on 'github', and written the following languages:
 
+* Mongo DB
+* Express
+* Angular
+* NodeJs
+In addition our code contains:
+
 * HTML
-* JS-Angular
 * CSS
+* Java Script / JQuery
+* BootStrap
 
 #License
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
