@@ -6,7 +6,7 @@
 
 ###[Prototype](https://github.com/shoamco/Smart-School-reshit/tree/master/Prototype)
 
-###[Developers Manual](https://github.com/shoamco/Smart-School-reshit/wiki/development)
+###[Developers Manual](https://github.com/shoamco/Smart-School-reshit/wiki/Developers-Manual)
 
 ###Next Iteration:
 [Iteration 1](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-1)
