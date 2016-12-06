@@ -8,8 +8,6 @@ The code is managed on 'github', and written the following languages:
 * Express
 * Angular
 * NodeJs
-In addition our code contains:
-
 * HTML
 * CSS
 * Java Script / JQuery
