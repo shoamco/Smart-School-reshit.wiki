@@ -36,11 +36,11 @@ Client - include all files of client side:
 *package.json - This file presents the impotred code packages that are needed to run this application.
 
 #Compilation & Running
-* Make sure MongoDB server is running
-* Upload your Drive API files (client_secret.json & drive-nodejs-creds.json) to your server - for more info [ click here](https://developers.google.com/drive/v3/web/quickstart/nodejs)
-* use npm start to start the server
-     <br>npm run debug run server with debug messages
-
+* install  Visual studio 
+*. MongoDB Compile
+* Make sure MongoDB server is running 
+* build and run. 
+ 
 
 
 
