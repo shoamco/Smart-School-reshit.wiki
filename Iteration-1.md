@@ -4,7 +4,7 @@
 ## Iteration Goals
 * Building and creating the SQL tables.
 * Getting to know angular and the first design of the app.
-* Build the login/logout options.
+*.
 * Build the pages of the app.
 
 ## Roles
@@ -24,10 +24,9 @@
 * Building the SQL tables- 10 Points
 * Creating the SQL tables- 10 Points
 * Getting to know angular and the first design of the app - 10 Points
-* Build the login/logout options- 10 Points
 * Being able to add and delete details - 5 Points
 
-Total: 55 points
+Total: 45 points
 
 ## Results:
 * This is the result of our Design (with Angular):
