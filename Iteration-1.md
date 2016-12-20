@@ -9,7 +9,7 @@
 
 ## Roles
 
-* Scrum Master:[Chanami](), []()
+* Scrum Master: Chanami
 
 ## Issue Management
 [Our Issues](https://github.com/shoamco/Smart-School-reshit/issues)
