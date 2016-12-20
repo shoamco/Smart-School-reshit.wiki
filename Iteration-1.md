@@ -41,10 +41,12 @@ Total: 45 points
 
 ##Team Cooperation:
 
-We splited to 2 teams, when one supports the other. We merged the work the teams have done.
+We splited to 2 teams,
+1-(chanami, shoam, naomi),2-(yael, hodaya, hila)
+when one supports the other. We merged the work the teams have done.
 
 ## Meeting Summary
 
-We decided to learn MongoDB and build our database. We chose the design and split remainig work between the team members.
+We decided to learn MongoDB and build our database, instead of focusing on the basic html pages and javascript, We hosed the design and split remainig work between the team members.
 ## Next Iteration
 [Iteration 2]()
