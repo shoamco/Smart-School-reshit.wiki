@@ -13,7 +13,7 @@
 * Product Owner:[ ](), [ ]()
 
 ## Issue Management
-[Our Issues]()
+[Our Issues](https://github.com/shoamco/Smart-School-reshit/issues)
 ## Tests
 - [x] Moving between Pages .
 - [x] Inserting information to the database .
@@ -40,7 +40,7 @@ Total: 45 points
 
 (Later on we will merge them all together..)
 
-##Team Cooperation
+##Team Cooperation:
 
 We splited to 2 teams, when one supports the other. We merged the work the teams have done.
 
