@@ -9,8 +9,7 @@
 
 ## Roles
 
-* Scrum Master:[](), []()
-* Product Owner:[ ](), [ ]()
+* Scrum Master:[Chanami](), []()
 
 ## Issue Management
 [Our Issues](https://github.com/shoamco/Smart-School-reshit/issues)
@@ -44,5 +43,8 @@ Total: 45 points
 
 We splited to 2 teams, when one supports the other. We merged the work the teams have done.
 
+## Meeting Summary
+
+We decided to learn MongoDB and build our database. We chose the design and split remainig work between the team members.
 ## Next Iteration
 [Iteration 2]()
