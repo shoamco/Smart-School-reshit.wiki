@@ -20,12 +20,13 @@
 
 ## Points:
 * Building Home Page - 10 Points
-* Building the SQL tables- 10 Points
-* Creating the SQL tables- 10 Points
+* Learing MongoDb and Mlab - 10 Points
+* Creating an accout and dowonloading MongoDB- 10 Points
 * Getting to know angular and the first design of the app - 10 Points
-* Being able to add and delete details - 5 Points
+* First basic functions in angular-switching between pages - 10 Points
+* creating an Mlab database demo -5 Points
 
-Total: 45 points
+Total: 55 points
 
 ## Results:
 * This is the result of our Design (with Angular):
@@ -42,7 +43,7 @@ Total: 45 points
 ##Team Cooperation:
 
 We splited to 2 teams, <br>
-1-(chanami, shoam, naomi), 2-(yael, hodaya, hila) <br>
+1-(chanami, shoam, naomi), 2-(yael, hodaya, hila), <br>
 when one supports the other. We merged the work the teams have done.
 
 ## Meeting Summary
