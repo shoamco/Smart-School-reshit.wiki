@@ -41,8 +41,8 @@ Total: 45 points
 
 ##Team Cooperation:
 
-We splited to 2 teams,
-1-(chanami, shoam, naomi),2-(yael, hodaya, hila)
+We splited to 2 teams,</br>
+1-(chanami, shoam, naomi), 2-(yael, hodaya, hila)</br>
 when one supports the other. We merged the work the teams have done.
 
 ## Meeting Summary
