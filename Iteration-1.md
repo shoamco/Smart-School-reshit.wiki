@@ -42,7 +42,7 @@ Total: 45 points
 
 ##Team Cooperation
 
-*We splited to small teams and pairs, when one supports the other. We merged changes and seperated work after all teams have done.
+We splited to 2 teams, when one supports the other. We merged the work the teams have done.
 
 ## Next Iteration
 [Iteration 2]()
