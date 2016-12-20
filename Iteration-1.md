@@ -33,10 +33,15 @@ Total: 55 points
 ![Angular]
 ()
 * This is the results of our Database:
-![login]
-()
-![register]
-()
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8Fdb1.PNG"/>
+* student collection
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8Fdb%D7%94.PNG">
+## Main Tasks panel
+* AT THE BEGGING:<br>
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG">
+*AT THE END:<br>
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94%D7%A1%D7%95%D7%A3.PNG">
+
 
 (Later on we will merge them all together..)
 
