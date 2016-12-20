@@ -39,5 +39,10 @@ Total: 45 points
 ()
 
 (Later on we will merge them all together..)
+
+##Team Cooperation
+
+*We splited to small teams and pairs, when one supports the other. We merged changes and seperated work after all teams have done.
+
 ## Next Iteration
 [Iteration 2]()
