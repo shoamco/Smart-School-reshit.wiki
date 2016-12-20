@@ -55,4 +55,4 @@ when one supports the other. We merged the work the teams have done.
 
 We decided to learn MongoDB and build our database, instead of focusing on the basic html pages and javascript, We hosed the design and split remainig work between the team members.
 ## Next Iteration
-[Iteration 2]()
+[Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-2)
