@@ -1,5 +1,5 @@
 
-[אבן דרך](https://github.com/shoamco/Smart-School-reshit/milestone/1)
+
 
 ## Iteration Goals
 * Building and creating the SQL tables.
