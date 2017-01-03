@@ -41,9 +41,10 @@ Total: 55 points
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG"/>
 ####AT THE END:<br>
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94%D7%A1%D7%95%D7%A3.PNG">
-#### 
+#### our application pages <br>
+##### staff page <br>
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/smart%20school%20reshit-code/%E2%80%8F%E2%80%8F%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%9E%D7%A1%D7%9A%20(2).png">
-
+##### class page <br>
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/smart%20school%20reshit-code/%E2%80%8F%E2%80%8F%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%9E%D7%A1%D7%9A%20(3).png">
 
 
