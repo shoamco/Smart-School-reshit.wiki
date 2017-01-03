@@ -3,7 +3,7 @@
 
 ## Iteration Goals
 * Learn MongoDB and mongoose
-*Create basic database functions
+* Create basic database functions
 
 ## Roles
 
