@@ -14,7 +14,7 @@
 ## Tests
 - [x] Inserting,pulling and changing data on the database .
 
-
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/p2.PNG">
 
 ## Meeting Summary
 
