@@ -10,7 +10,7 @@
 * Scrum Master: Chanami
 
 ## Issue Management
-[Our Issues](https://github.com/shoamco/Smart-School-reshit/issues)
+[Our Issues](https://github.com/shoamco/Smart-School-reshit/milestone/2)
 ## Tests
 - [x] Inserting,pulling and changing data on the database .
 
