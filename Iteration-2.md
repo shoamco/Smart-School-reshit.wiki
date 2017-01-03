@@ -16,12 +16,6 @@
 
 
 
-## Results:
-## Main Tasks panel
-
-
-
-
 ## Meeting Summary
 
 We learned mongoDB and mongoose together, and worked on functions.
