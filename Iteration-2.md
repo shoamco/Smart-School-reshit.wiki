@@ -43,7 +43,7 @@ Total: 55 points
 
 ## Meeting Summary
 
-We learned mpngoDB and mongoose together, and worked on functions.
+We learned mongoDB and mongoose together, and worked on functions.
 
 ## Next Iteration
 [Iteration 2](https://github.com/shoamco/Smart-School-reshit/wiki/Iteration-2)
