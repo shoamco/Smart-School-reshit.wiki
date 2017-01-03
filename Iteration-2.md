@@ -22,4 +22,3 @@
 We learned mongoDB and mongoose together, and worked on functions.
 
 ## Next Iteration
-[SDS](https://github.com/shoamco/Smart-School-reshit/wiki/SDS)
