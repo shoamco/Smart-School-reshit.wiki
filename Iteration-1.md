@@ -38,14 +38,14 @@ Total: 55 points
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/_%D7%90%D7%9F_%D7%90%D7%9Fdb_%D7%A4.PNG"/>
 ## Main Tasks panel
 #### AT THE BEGGING:<br>
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG"/>
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/_%D7%90%D7%9F_%D7%90%D7%9F_%C2%A3_%C2%A2_%D7%A9_%D7%A3_%D7%A4.PNG/>
 ####AT THE END:<br>
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94%D7%A1%D7%95%D7%A3.PNG">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/_%D7%90%D7%9F_%D7%90%D7%9F_%C2%A3_%C2%A2_%D7%A9_%D7%A3_%D7%A4___%D7%A5__.PNG">
 ### our application pages <br>
 ####  my classes staff page <br>
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/smart%20school%20reshit-code/%E2%80%8F%E2%80%8F%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%9E%D7%A1%D7%9A%20(2).png">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/2.png">
 #### my class students page <br>
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/smart%20school%20reshit-code/%E2%80%8F%E2%80%8F%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%9E%D7%A1%D7%9A%20(3).png">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/3.png">
 
 
 (Later on we will merge them all together..)
