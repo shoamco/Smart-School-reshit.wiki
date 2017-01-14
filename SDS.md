@@ -35,16 +35,16 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 user logs in through browser or mobile-browser to server and server connected to data base 
 Our DB & Login will be provided by "MySQL DB"
 
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/deployment%20diagram.png">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/deployment%20diagram.png">
 
 
 
 ### CRC - Class Diagrams
 **represent the object oriented view and classs asssociations of a system.**
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/classes%20(1).png">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/classes%20(1).png">
 ###Sequence Diagrams:
 **head-teacher logs in to the application in to his home page  select a class to conform a class grades, conforms the conformed class would have a mark that it was conformed, and then logs out of the systum**
-<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Sequence.png">
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/Sequence.png">
 
 
 ###  Non-functional Requirements
