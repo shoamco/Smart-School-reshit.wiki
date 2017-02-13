@@ -78,6 +78,8 @@ we used the agile methodology for the first time - it was great to implements wh
 
 We also learned to use our time in a smarter way. In the beginning we wasted a lot of time on little things, and only a few members were abe to do useful tasks. In the next iteration we did better and all members were able to contribute as much as possible.
 
+Two out of the six members got married during the work on the project, so they were out of school for a while. The other team members had to work harder to make up for them. The married members then had to very hard in order to get back to work, to make up everything that changed in the meantime. The married members do not have internet at home so they had to go to special places to get access to the project and even run the code. Because some girls work until late hours, they were not available at the same time.
+
 Tools
 
 we used "WebStorm" as our main platform.
