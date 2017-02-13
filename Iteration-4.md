@@ -19,9 +19,36 @@ All group members worked together to accomplish all iteration tasks.
 
 ##Main Tasks panel
 
+## points
+
+Testing all functions:10
+Finishing CSS design:5
+Access permisions:7
+Adding change password:3
+Certificates:8
+New year switching class:7
+Make layout responsive:3
+
+Total: 43
+
+##diagrams
+
+##סקרי קוד???
+
 
 ## Meeting Summary
 In this Ieration, the meetings mostly focused on bugs that were found during testings, and on ways to finish the project on time.
+
+## Iteration Conclusion
+ - We have achieved all Iteration's tasks.
+ - We worked hard in order to finish up on time, and each team member did their best to contribute to the team.
+ - During the iteration we added functions we decided were needed.
+ - We decided to use regular login and not google login, since we had trouble and had to pay for access permission.
+ - The project is complete
+
+## The complete project - add when you have url
+
+[Smart School Reshit](https://github.com/shoamco/Smart-School-reshit/milestone/5)
 
 ## Team spirit
 
@@ -34,4 +61,28 @@ In general, the website's development process accomplished its goal. In each ite
 ## Wiki updates
 
 [User Manual](https://github.com/shoamco/Smart-School-reshit/wiki/User-Manual)
+
+## Project Summary:
+
+Main lessons we've learned:
+
+The requirements stage - in this stage we had the most integration with our client, building and writing the specification documents.
+We formulated the customer requirements and implemented his specification to the characterization documents. We had some technical exceptions like developing environment, developing languages and database type, security and more.due to the dynamism of the project some of our expectations turned out to be false.
+
+
+Working with the team - The team worked together in parallel. Some members met to work together, while others worked from home. it's was kind of difficult to work that way, because we were depended on eachother in a lot of stages, sometimes had to rewrite and fix code that other members changed and deal with conflicts. but as the time went by we learned to deal with the difficulties.
+
+we were team of six developers - it's was the first time we have worked in this way - it's was a great experience and we learn a lot about working in a group.
+
+we used the agile methodology for the first time - it was great to implements what we have learned in earlier courses.
+
+We also learned to use our time in a smarter way. In the beginning we wasted a lot of time on little things, and only a few members were abe to do useful tasks. In the next iteration we did better and all members were able to contribute as much as possible.
+
+Tools
+
+we used "WebStorm" as our main platform.
+As a version control system, we used "Github".
+For the database we used mlab and mongoose functions
+languages :HTML5, AngularJS, nodeJS and mongoose.
+external extensions : JQuery,, Bootstrap, Ajax.
 
