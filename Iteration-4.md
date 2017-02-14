@@ -52,8 +52,6 @@ Make layout responsive:3
 
 Total: 43
 
-##diagrams
-
 
 ## Meeting Summary
 In this Ieration, the meetings mostly focused on bugs that were found during testings, and on ways to finish the project on time.
@@ -65,7 +63,7 @@ In this Ieration, the meetings mostly focused on bugs that were found during tes
  - We decided to use regular login and not google login, since we had trouble and had to pay for access permission.
  - The project is complete
 
-## The complete project - add when you have url
+## The complete project
 
 [Smart School Reshit](https://github.com/shoamco/Smart-School-reshit/milestone/5)
 
