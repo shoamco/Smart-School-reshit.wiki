@@ -17,8 +17,6 @@ All group members worked together to accomplish all iteration tasks.
 - [x] Inserting,pulling and changing data on the database .
 - [x] trying all functions and making sure they work.
 
-## Main Tasks panel
-
 ## project pictures
 
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-03-55.png"/>
@@ -39,6 +37,8 @@ All group members worked together to accomplish all iteration tasks.
 
 <img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4%20(5).png"/>
 
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4.png"/>
+
 
 ## points
 
@@ -53,8 +53,6 @@ Make layout responsive:3
 Total: 43
 
 ##diagrams
-
-##סקרי קוד???
 
 
 ## Meeting Summary
