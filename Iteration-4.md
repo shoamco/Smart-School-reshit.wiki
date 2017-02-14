@@ -17,7 +17,28 @@ All group members worked together to accomplish all iteration tasks.
 - [x] Inserting,pulling and changing data on the database .
 - [x] trying all functions and making sure they work.
 
-##Main Tasks panel
+## Main Tasks panel
+
+## project pictures
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-03-55.png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-04-11.png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-05-25.png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-05-36.png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/Screenshot%20from%202017-02-14%2012-05-48.png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4%20(2).png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4%20(3).png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4%20(4).png"/>
+
+<img src="https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/pic/iter4%20(5).png"/>
+
 
 ## points
 
