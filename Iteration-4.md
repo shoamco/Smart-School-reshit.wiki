@@ -101,3 +101,5 @@ For the database we used mlab and mongoose functions
 languages :HTML5, AngularJS, nodeJS and mongoose.
 external extensions : JQuery,, Bootstrap, Ajax.
 
+[Project Summary Presentation](https://github.com/shoamco/Smart-School-reshit/blob/master/Wiki/smart_school.pptx)
+
