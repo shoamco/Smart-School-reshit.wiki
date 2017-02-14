@@ -63,10 +63,6 @@ In this Ieration, the meetings mostly focused on bugs that were found during tes
  - We decided to use regular login and not google login, since we had trouble and had to pay for access permission.
  - The project is complete
 
-## The complete project
-
-[Smart School Reshit](https://github.com/shoamco/Smart-School-reshit/milestone/5)
-
 ## Team spirit
 
 We started the project as couple of friends, each one wants to do their best in order to develope the best project as possible. It was a big advantage for us that we knew each other before because it helps us to deal with private issues and events more easily. As the project moved on, we understood more the importance of a team member that can give you his own point of view on many aspects. That helps to think about better solutions to the problems that occured during the project. We are finishing this project with the feeling that we accomplished our mission, we are more familiar with modern website application (client-server) than before, and we finished the project more united than before. Throughout the entire process, all the team members kept in mind to write the code according to our coding conventions which we specified in the beggining and did their best to contribute to the team efforts.
